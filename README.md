@@ -1,74 +1,68 @@
+<p align="center">
+  <img src="images/banner.png" alt="NG Stream Widgets overlays on a neon stage: a tip banner with confetti, a 5-star rating banner, the dare wheel and the slots" width="100%">
+</p>
+
 # NG Stream Widgets
 
-Hey, I'm **Neon Grey** 💜 I stream on **webcammodels.com / cammedia.com**, and I wanted my stream to look like *mine*: neon banners when someone tips, stars flying for a good rating, the dice and slots right on my picture. Now it all lives in one little browser extension, and I'm sharing it with you.
+Tips, ratings, the dare wheel, slots and dice on **webcammodels.com / cammedia.com** usually show up as small text lines in the room. NG Stream Widgets turns them into animated overlays right on your camera picture, so your viewers see them too.
 
-**No streaming app, no OBS, no setup marathon.** Install the extension, click **Streaming Controls** on the site, and go live with your chat on your camera.
+**You decide what shows up.** Switch ratings, tips, the room chat and chat games on or off one by one, and pick the Dark or Light theme to match the mood of your stream.
 
-### ⬇️ [Get the latest release](https://github.com/neongreycodes/ng-stream-widgets/releases/latest)
+It's a Chrome extension, so you don't need OBS or any other streaming software.
 
-Under *Assets*: `ng-stream-widgets-extension-….zip`. **What's new** is always in the release notes on that page. Made for **Google Chrome** on your computer (Mac or Windows).
+### 💾 [Download NG Stream Widgets](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.0/ng-stream-widgets-extension-v1.0.0.zip)
+
+Needs Google Chrome (Mac or Windows), a webcam and your account on the site. Setup takes a few minutes, once: **[install guide](docs/install.md)**.
+
+## What shows up on your stream
+
+| When… | your viewers see |
+| --- | --- |
+| someone tips | a banner with their animated avatar and confetti, and the **Latest Tip** card |
+| someone gives you 5 stars | a rating banner with flying stars, and the **Latest Rating** card |
+| someone requests something from your tip menu | "neonwonderland requested Wave hello · 40 tokens", with confetti |
+| someone spins the dare wheel | the wheel spins on your picture and shows the dare it landed on |
+| you spin the slots or roll the dice | the game right on your picture, with your avatar in front |
+| people talk in the room | a chat box with avatars and the site's emojis (private messages never show) |
+
+Also on board:
+
+- **Be right back:** one switch covers your camera with an away screen. Tips and games that come in meanwhile wait and play in order when you're back.
+- **One thing at a time:** overlays queue up instead of piling on top of each other.
+- **Better picture and sound:** your camera runs in HD (720p, 30 fps), and the site's voice filter is off, so music sounds like music and not like a phone call.
 
 ## How it works
 
-The extension opens a small **stage** window: your webcam, with your chat's moments on top. You share that window once, and the site gets it as your camera, a camera called **"NG Stream Widgets"**. Your viewers see your picture with the overlays; you keep chatting on the site as always.
+The extension opens a small **stage** window: your webcam with the overlays on top. You share it once, and the site receives it as a camera called "NG Stream Widgets". Everything else, from going live to Be right back, you control in Chrome's side panel next to the site.
 
-Everything is steered from Chrome's **side panel**, right next to your chat: three steps to go live, your microphone, Be right back, and your setup.
+## Your stuff stays yours
 
-## Your chat, on your stream
+No accounts, no tracking, no analytics. Everything runs in Chrome on your computer.
 
-| When… | your stream shows |
-| --- | --- |
-| someone **tips** | a banner with their animated avatar, confetti, and the **Latest Tip** card |
-| someone gives you **5 stars** | a rating banner with stars, and the **Latest Rating** card |
-| someone buys from your **tip menu** | "neonwonderland requested Wave hello · 40 tokens", confetti included |
-| someone spins your **dare wheel** | the **Dare Wheel**: you're the dial, a neon light circles you, and the chat's dare rises in under you 😎 |
-| you spin the **slots** or roll the **dice** | the game right on your picture, with your avatar in front |
-| your **room chats** | a chat box with avatars and the site's emojis (private messages never show) |
+- **Sites:** only webcammodels.com / cammedia.com. It reads the public room for tips and ratings and adds the Streaming Controls button, hence Chrome's "read and change your data" note.
+- **Camera:** goes to the site like any webcam. Nothing else gets it, nothing is recorded.
+- **Microphone:** stays the site's own. Only the voice filter is turned off.
+- **Online:** besides the site, only avatars for the banners and an update check on this page (every 6 hours at most).
+- **Settings:** stay in Chrome on your computer.
 
-**And:**
+*The fine print, because someone always asks: this describes what the extension does, it's not a legal promise.*
 
-- **Be right back:** one switch covers your camera with a full away screen (with your room chat on it, if you like). Tips and games that come in meanwhile wait and play in order when you're back.
-- **No pile-ups:** everything waits its turn, so every moment gets its own spotlight.
-- **Two looks:** Dark (neon at night) and Light (the same street by day).
-- **Four switches:** Ratings, Tips, Chat and Chat games. Only show what you want.
-- **A better picture:** the extension asks your camera for HD (720p, 30 fps), and switches off the site's voice filter, so music sounds like music and not like a phone call.
+## Help, bugs and ideas
 
-## Install
+- Something not working as expected? The **[troubleshooting page](docs/troubleshooting.md)** covers the usual suspects.
+- Found a bug or have an idea? Open an **[issue](https://github.com/neongreycodes/ng-stream-widgets/issues)** (needs a free GitHub account).
 
-Unzip, load it in Chrome, done. Then three clicks every time you go live. **[→ The install guide](docs/install.md)**
+No question is too small, and beginners are very welcome. Be kind: everyone is welcome here. 🌈
 
-## 🔒 Your stuff stays yours
+## Credits
 
-No accounts, no tracking, no analytics, no app. Everything happens in your browser:
+- [Inter Display](https://rsms.me/inter/) font (SIL OFL 1.1)
+- [Font Awesome 4.7](https://fontawesome.com/v4/) icons (SIL OFL 1.1 / MIT)
+- [canvas-confetti](https://github.com/catdad/canvas-confetti) (ISC)
+- Retro Grid by [Magic UI](https://magicui.design) (MIT)
 
-- The extension only works on **webcammodels.com / cammedia.com**. That's why Chrome says it can *"read and change your data"* there: it reads your chat to know who tipped, and adds the Streaming Controls button to your webcam bar.
-- Your **camera picture** goes to the site exactly like any webcam would, through the site's own broadcast. Nothing else gets it, nothing is recorded.
-- Your **microphone** stays the site's own: the extension never touches what you say, only the voice filter setting.
-- Only two little things go online besides the site itself: **avatars** from the site's own avatar server (for the banners), and a peek at this page for **updates** (at most every 6 hours).
-- Your settings (camera, look, switches, the latest tip and rating) stay in Chrome on your computer.
-
-*My lawyer just cleared his throat, so: this describes what the extension does, it is no legal promise in the actual sense.*
-
-## Something off?
-
-| Problem | What to do |
-| --- | --- |
-| No **Streaming Controls** button on the site | Reload the chat page. Still nothing? Check in `chrome://extensions` that NG Stream Widgets is on. |
-| The **camera list** is empty | Click **Open stage** in the side panel: the stage asks Chrome for your camera. On a Mac, Chrome also needs **System Settings → Privacy & Security → Camera**. |
-| **Go Live** is greyed out | Share the stage first (step 2), and make sure the chat page is open and you're logged in. |
-| The site shows your **plain camera** | The stage isn't shared (anymore). Click **Show stage**, then **Share this tab** again. |
-| Tips show, but **slots and dice don't** | The extension needs your chat name. Click its icon: is your name under **Username**? If not, type it under **Options**. |
-| The stage and the side panel **closed by themselves** | The chat page reloaded or the site disconnected you. Click **Streaming Controls** and share the stage again. |
-
-## Talk to me 💬
-
-- **Bugs:** open an [issue](https://github.com/neongreycodes/ng-stream-widgets/issues), or DM me on webcammodels.com when I'm online, Fan Mail when I'm offline.
-- Using it on your stream? Show me, I'd love to see it! 💜
-
-No question is too small, beginners are very welcome. Be kind: everyone is welcome here, whoever you are. 🌈
+Their license files are inside the extension's folder.
 
 ---
 
-Uses the Inter Display font (SIL OFL 1.1), Font Awesome 4.7 (SIL OFL 1.1 / MIT), canvas-confetti (ISC), Magic UI's Retro Grid (MIT) and audiocn's Electric Bar Visualizer by OrcDev (MIT). Their license files are inside the extension's folder.
-
-Made with love (and too much neon) by Neon Grey. 💜
+Made with a combination of too much coffee and sparkles. 🩷
