@@ -8,7 +8,7 @@ You do this once. Afterwards, going live takes three clicks.
 
 ## 1. Download
 
-1. **[Download the extension](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.0/ng-stream-widgets-extension-v1.0.0.zip)** and unzip it.
+1. **[Download the extension](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.1/ng-stream-widgets-extension-v1.0.1.zip)** and unzip it.
 2. Move the `ng-stream-widgets-extension` folder somewhere it can stay, like your Documents. Chrome loads the extension from there, so don't delete it later.
 
 ## 2. Add it to Chrome
@@ -62,7 +62,7 @@ If the page reloads, the stage and side panel close. Click **Streaming Controls*
 
 When the NG icon or the side panel says **"Update available"**:
 
-1. **[Download the new version](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.0/ng-stream-widgets-extension-v1.0.0.zip)** and unzip it.
+1. **[Download the new version](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.1/ng-stream-widgets-extension-v1.0.1.zip)** and unzip it.
 2. Replace everything inside your `ng-stream-widgets-extension` folder with the new files.
 3. In `chrome://extensions`, click the reload arrow on NG Stream Widgets, then reload the site.
 
