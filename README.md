@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.png" alt="NG Stream Widgets overlays on a neon stage: a tip banner with confetti, a 5-star rating banner, the dare wheel and the slots" width="100%">
+  <img src="images/banner.png" alt="NG Stream Widgets: a webcam picture with the stream overlays floating above it in layers (tip banner, rating, tip menu, slots, dice, room chat and confetti), over a neon grid at night" width="100%">
 </p>
 
 # NG Stream Widgets
