@@ -10,11 +10,11 @@ Tips, ratings, the dare wheel, slots and dice on **webcammodels.com / cammedia.c
 
 It's a Chrome extension, so you don't need OBS or any other streaming software.
 
-### Step 1: 💾 [Download NG Stream Widgets](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.2/ng-stream-widgets-extension-v1.0.2.zip)
+### Step 1: [Download NG Stream Widgets](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.2/ng-stream-widgets-extension-v1.0.2.zip)
 
 Needs Google Chrome (Mac or Windows), a webcam and your account on the site.
 
-### Step 2: **[install guide](docs/install.md)**
+### Step 2: **[Install guide](docs/install.md)**
 
 Setup takes a few minutes, once.
 
