@@ -10,10 +10,13 @@ Tips, ratings, the dare wheel, slots and dice on **webcammodels.com / cammedia.c
 
 It's a Chrome extension, so you don't need OBS or any other streaming software.
 
-### 💾 [Download NG Stream Widgets](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.2/ng-stream-widgets-extension-v1.0.2.zip)
+### 1. Step: 💾 [Download NG Stream Widgets](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.2/ng-stream-widgets-extension-v1.0.2.zip)
 
+Needs Google Chrome (Mac or Windows), a webcam and your account on the site.
 
-Needs Google Chrome (Mac or Windows), a webcam and your account on the site. Setup takes a few minutes, once: **[install guide](docs/install.md)**.
+### 2. Step: **[install guide](docs/install.md)**
+
+Setup takes a few minutes, once.
 
 ## What shows up on your stream
 
@@ -23,14 +26,14 @@ Needs Google Chrome (Mac or Windows), a webcam and your account on the site. Set
 | someone gives you 5 stars | a rating banner with flying stars, and the **Latest Rating** card |
 | someone requests something from your tip menu | "neonwonderland requested Wave hello · 40 tokens", with confetti |
 | someone spins the dare wheel | the wheel spins on your picture and shows the dare it landed on |
-| you spin the slots or roll the dice | the game right on your picture, with your avatar in front |
+| you win slots or dice | a winning banner animation with your avatar shows up|
 | people talk in the room | a chat box with avatars and the site's emojis (private messages never show) |
 
 Also on board:
 
 - **Be right back:** one switch covers your camera with an away screen. Tips and games that come in meanwhile wait and play in order when you're back.
 - **One thing at a time:** overlays queue up instead of piling on top of each other.
-- **Better picture and sound:** your camera runs in HD (720p, 30 fps), and the site's voice filter is off, so music sounds like music and not like a phone call.
+- **Better picture and sound:** Select your broadcasting quality from HD to SD and the site's voice filter is off, so music sounds like music and not like a phone call.
 
 ## How it works
 
