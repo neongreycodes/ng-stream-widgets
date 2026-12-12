@@ -8,7 +8,7 @@ You do this once. Afterwards, going live takes three clicks.
 
 ## 1. Download
 
-1. **[Download the extension](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.1/ng-stream-widgets-extension-v1.0.1.zip)** and unzip it.
+1. **[Download the extension](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.2/ng-stream-widgets-extension-v1.0.2.zip)** and unzip it.
 2. Move the `ng-stream-widgets-extension` folder somewhere it can stay, like your Documents. Chrome loads the extension from there, so don't delete it later.
 
 ## 2. Add it to Chrome
