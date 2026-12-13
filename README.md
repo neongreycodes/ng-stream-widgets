@@ -74,6 +74,12 @@ No accounts, no tracking, no analytics. Everything runs in Chrome on your comput
 
 No question is too small, and beginners are very welcome. Be kind: everyone is welcome here. 🌈
 
+## Support
+
+NG Stream Widgets is a passion project I build in my free time. If you like it and want to show some love and support further development, take a look at my wishlist.
+
+[![🎀 Support: my wishlist](https://img.shields.io/badge/%F0%9F%8E%80%20Support-my%20wishlist-ff69b4)](https://throne.com/neongrey)
+
 ## Credits
 
 - [Inter Display](https://rsms.me/inter/) font (SIL OFL 1.1)
