@@ -8,7 +8,7 @@ You do this once. Afterwards, going live takes three clicks.
 
 ## 1. Download
 
-1. **[Download the extension](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.2/ng-stream-widgets-extension-v1.0.2.zip)** and unzip it.
+1. **[Download the extension](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.3/ng-stream-widgets-extension-v1.0.3.zip)** and unzip it.
 2. Move the `ng-stream-widgets-extension` folder somewhere it can stay, like your Documents. Chrome loads the extension from there, so don't delete it later.
 
 ## 2. Add it to Chrome
@@ -47,10 +47,22 @@ Two Chrome messages you may see, both normal:
 In the side panel under **Setup**, saved for next time:
 
 - **Camera:** which webcam to use
-- **Theme:** Dark or Light
+- **Theme:** Dark or Custom
 - **Ratings, Tips, Chat, Chat games:** switch off what you don't want on your stream
 
 Your username is found automatically. If it's missing or wrong (click the NG icon to check), type it under **Options**.
+
+## Your own look
+
+**Dark** is the standard theme, with the moving glow and confetti. To change colours, effects, text size or layout, click **Edit Custom theme** under **Theme**. A live preview of your overlay opens in a new tab, with the controls in the side panel next to it.
+
+Nothing reaches your stream until you click **Save**. **Close** asks first if you have unsaved changes.
+
+Looking for the Glow Animation and Confetti switches? They're in the Custom theme now.
+
+## Save your settings to a file
+
+At the bottom of the side panel, **Export** saves your whole setup, Custom theme included, to a file. **Import** brings it back, for example after reinstalling or on another computer. Import is locked while you're live.
 
 ## Every next stream
 
@@ -62,7 +74,7 @@ If the page reloads, the stage and side panel close. Click **Streaming Controls*
 
 When the NG icon or the side panel says **"Update available"**:
 
-1. **[Download the new version](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.1/ng-stream-widgets-extension-v1.0.1.zip)** and unzip it.
+1. **[Download the new version](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.3/ng-stream-widgets-extension-v1.0.3.zip)** and unzip it.
 2. Replace everything inside your `ng-stream-widgets-extension` folder with the new files.
 3. In `chrome://extensions`, click the reload arrow on NG Stream Widgets, then reload the site.
 

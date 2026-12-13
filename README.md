@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="images/banner.png" alt="NG Stream Widgets: a webcam picture with the stream overlays floating above it in layers (tip banner, rating, tip menu, slots, dice, room chat and confetti), over a neon grid at night" width="100%">
+  <img src="images/banner.jpg" alt="NG Stream Widgets: a webcam picture with the stream overlays floating above it in layers (tip banner, tip menu request, rating, room chat and confetti), next to the Custom theme editor with its colours, effects and text size, over a neon grid at night" width="100%">
 </p>
 
 # NG Stream Widgets
 
 Tips, ratings, the dare wheel, slots and dice on **webcammodels.com / cammedia.com** usually show up as small text lines in the room. NG Stream Widgets turns them into animated overlays right on your camera picture, so your viewers see them too.
 
-**You decide what shows up.** Switch ratings, tips, the room chat and chat games on or off one by one, and pick the Dark or Light theme to match the mood of your stream.
+**You decide what shows up.** Switch ratings, tips, the room chat and chat games on or off one by one, and use the Dark theme or make your own look with the Custom theme.
 
 It's a Chrome extension, so you don't need OBS or any other streaming software.
 
-### Step 1: [Download NG Stream Widgets](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.2/ng-stream-widgets-extension-v1.0.2.zip)
+### Step 1: [Download NG Stream Widgets](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.3/ng-stream-widgets-extension-v1.0.3.zip)
 
 Needs Google Chrome (Mac or Windows), a webcam and your account on the site.
 
@@ -35,6 +35,21 @@ Also on board:
 - **One thing at a time:** overlays queue up instead of piling on top of each other.
 - **Better picture and sound:** Select your broadcasting quality from HD to SD and the site's voice filter is off, so music sounds like music and not like a phone call.
 
+## Make it your own: the Custom theme
+
+Dark is the standard look, with the moving neon glow and confetti. If you want different colours or a lighter look, build your own with the Custom theme.
+
+In the side panel under **Theme**, click **Edit Custom theme**. A live preview of your overlay opens in a new tab, with the controls in the side panel next to it:
+
+- **Colours:** accent, surface, background, grid, text and chat text
+- **Effects:** the glow animation and confetti on or off, with **Play** to try the confetti in the preview
+- **Text size:** small, medium or large
+- **Layout:** move the left column and the banners away from the edges, and choose how many chat lines show on stream
+
+The preview changes as you go. Your stream gets the new look when you click **Save**.
+
+Your whole setup, Custom theme included, fits in one settings file: **Export** and **Import** at the bottom of the side panel. Handy after a reinstall or on another computer.
+
 ## How it works
 
 The extension opens a small **stage** window: your webcam with the overlays on top. You share it once, and the site receives it as a camera called "NG Stream Widgets". Everything else, from going live to Be right back, you control in Chrome's side panel next to the site.
@@ -47,7 +62,7 @@ No accounts, no tracking, no analytics. Everything runs in Chrome on your comput
 - **Camera:** goes to the site like any webcam. Nothing else gets it, nothing is recorded.
 - **Microphone:** stays the site's own. Only the voice filter is turned off.
 - **Online:** besides the site, only avatars for the banners and an update check on this page (every 6 hours at most).
-- **Settings:** stay in Chrome on your computer.
+- **Settings:** stay in Chrome on your computer, and in a file only if you **Export** them.
 
 *The fine print, because someone always asks: this describes what the extension does, it's not a legal promise.*
 
