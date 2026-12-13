@@ -10,7 +10,7 @@ Tips, ratings, the dare wheel, slots and dice on **webcammodels.com / cammedia.c
 
 It's a Chrome extension, so you don't need OBS or any other streaming software.
 
-### Step 1: [Download NG Stream Widgets](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.3/ng-stream-widgets-extension-v1.0.3.zip)
+### Step 1: [Download NG Stream Widgets](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.4/ng-stream-widgets-extension-v1.0.4.zip)
 
 Needs Google Chrome (Mac or Windows), a webcam and your account on the site.
 
@@ -31,7 +31,7 @@ Setup takes a few minutes, once.
 
 Also on board:
 
-- **Be right back:** one switch covers your camera with an away screen. Tips and games that come in meanwhile wait and play in order when you're back.
+- **Be right back:** one switch covers your camera with an away screen. Tips and games that come in meanwhile wait and play in order when you're back. If you like, switch on **Show Your Support** and the away screen shows what powers your overlay.
 - **One thing at a time:** overlays queue up instead of piling on top of each other.
 - **Better picture and sound:** Select your broadcasting quality from HD to SD and the site's voice filter is off, so music sounds like music and not like a phone call.
 
@@ -45,8 +45,9 @@ In the side panel under **Theme**, click **Edit Custom theme**. A live preview o
 - **Effects:** the glow animation and confetti on or off, with **Play** to try the confetti in the preview
 - **Text size:** small, medium or large
 - **Layout:** move the left column and the banners away from the edges, and choose how many chat lines show on stream
+- **Avatar:** upload any photo for your avatar circles on stream (tip menu, Dare Wheel, game wins and Be right back). The middle is cropped to a square, and **Remove** brings back your site avatar
 
-The preview changes as you go. Your stream gets the new look when you click **Save**.
+The preview changes as you go. Your stream gets the new look when you click **Save**. Be right back takes your Custom theme colours too.
 
 Your whole setup, Custom theme included, fits in one settings file: **Export** and **Import** at the bottom of the side panel. Handy after a reinstall or on another computer.
 
@@ -62,7 +63,7 @@ No accounts, no tracking, no analytics. Everything runs in Chrome on your comput
 - **Camera:** goes to the site like any webcam. Nothing else gets it, nothing is recorded.
 - **Microphone:** stays the site's own. Only the voice filter is turned off.
 - **Online:** besides the site, only avatars for the banners and an update check on this page (every 6 hours at most).
-- **Settings:** stay in Chrome on your computer, and in a file only if you **Export** them.
+- **Settings:** stay in Chrome on your computer, your avatar picture included, and in a file only if you **Export** them.
 
 *The fine print, because someone always asks: this describes what the extension does, it's not a legal promise.*
 
