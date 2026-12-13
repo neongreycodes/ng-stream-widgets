@@ -15,6 +15,9 @@ Usually everything just works. If something doesn't, the fix is most likely here
 | The Glow Animation and Confetti switches are gone | They moved into the Custom theme: **Edit Custom theme** under **Theme**, then **Effects**. |
 | Your Custom theme changes don't show on stream | Click **Save** in the Custom theme, and check that **Theme** is set to **Custom**. |
 | **Import** is greyed out | Import is locked while you're live. Stop the stream first. |
+| Your uploaded avatar picture doesn't show | The picture only shows on the Custom theme. Dark always uses your avatar from the site. Also click **Save** after uploading. |
+| Your avatar picture doesn't make faces | That's expected: an uploaded picture is static. The circle still moves and glows. |
+| The **1080p** tab is dimmed | Your screen is too small for 1080p. The stage window needs a screen bigger than full HD at normal scaling, so you get 720p. Retina Macs and larger screens keep 1080p. |
 
 Still stuck? Open an **[issue](https://github.com/neongreycodes/ng-stream-widgets/issues)** and describe what you see.
 
