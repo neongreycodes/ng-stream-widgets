@@ -4,21 +4,13 @@
 
 # NG Stream Widgets
 
-Tips, ratings, the dare wheel, slots and dice on **webcammodels.com / cammedia.com** usually show up as small text lines in the room. NG Stream Widgets turns them into animated overlays right on your camera picture, so your viewers see them too. Set a stream goal and a pill on your picture fills up with every token.
+Tips, ratings, the dare wheel, slots and dice on **webcammodels.com / cammedia.com** usually show up as small text lines in the room. NG Stream Widgets turns them into animated overlays right on your camera picture, so your viewers see them too. It runs in its own tab in Google Chrome, no OBS needed.
 
-**You decide what shows up.** Switch alerts, game wins, the room chat and the goal on or off one by one, and pick a look or make your own.
-
-It runs in Google Chrome, in its own tab, so you don't need OBS or any other streaming software.
-
-### Step 1: [Download NG Stream Widgets](https://github.com/neongreycodes/ng-stream-widgets/releases/latest/download/ng-stream-widgets-extension.zip)
+**[Download](https://github.com/neongreycodes/ng-stream-widgets/releases/latest/download/ng-stream-widgets-extension.zip)** · **[Install guide](docs/install.md)** · **[Release notes](https://github.com/neongreycodes/ng-stream-widgets/releases)**
 
 Needs Google Chrome 116 or newer (Mac or Windows), a webcam and your account on the site.
 
-### Step 2: **[Install guide](docs/install.md)**
-
-Setup takes a few minutes, once.
-
-## What shows up on your stream
+## What your viewers see
 
 | When… | your viewers see |
 | --- | --- |
@@ -28,48 +20,10 @@ Setup takes a few minutes, once.
 | someone spins the dare wheel | the wheel spins on your picture and shows the dare it landed on |
 | you win slots or dice | a winning banner animation with your avatar |
 | people talk in the room | a chat box with avatars and the site's emojis (private messages never show) |
-| you set a goal | a pill like "120 / 500 tokens" that fills up with every token, then **Reached** with confetti |
+| you set a goal | a pill like "120 / 500 tokens" that fills up with every token |
+| you take a break | **Be right back** covers your camera, and tips that come in meanwhile play when you're back |
 
-Also on board:
-
-- **Be right back:** one click covers your camera with an away screen. Tips and games that come in meanwhile wait and play in order when you're back.
-- **One thing at a time:** overlays queue up instead of piling on top of each other.
-- **Better picture and sound:** pick your quality from 1080p to 480p, and the site's voice filter is off, so music sounds like music and not like a phone call.
-- **Controls on the site:** while you're live, the site's webcam bar shows whether the overlay is on your stream, plus **Be right back**, **Mute** and **Stop Broadcast**. No need to leave the chat.
-- **Shortcuts in any tab:** **Alt+Shift+B** for Be right back, **Alt+Shift+M** for your microphone.
-
-## New in 2.0: the stream goal
-
-Give your goal a title, a target and an icon, and a pill in the top-left corner of your picture shows the title and how far you are, like "120 / 500 tokens", with a bar that fills up.
-
-- **Every token counts once:** tips, paid tip menu requests and paid dares.
-- **Reached:** the pill says so, with confetti.
-- **Your timing:** show it all the time, or every few minutes for a few seconds. It stays on screen during banners and the dare wheel.
-- **Reset count** starts over whenever you want.
-
-It's off until you switch it on in **Features & Design → Goal**.
-
-## How it works
-
-The **NG Stream Widgets** button on the site's webcam bar opens one tab next to the chat: your camera with the overlay on top, and the **Stream** panel beside it. Pick your camera and quality, click **Connect** once, then **Go Live**.
-
-Connect opens a pinned tab, "NG Stream Widgets · on air". That's what your viewers see: your camera with the overlay and nothing else. It can stay in the background, just keep it open while you're live.
-
-## Make it your own: Features & Design
-
-Click **✦ Features & Design** under the Stream panel. Your overlay opens up as a stack of its layers, and you pick one to change it:
-
-| Part | What's in it |
-| --- | --- |
-| **Goal** | title, target, icon, and how often it shows |
-| **Alerts** | tips and ratings on or off, and where the banners sit |
-| **Game wins** | dice and slots wins on or off |
-| **Sidebar** | the room chat, how many lines, and where it sits |
-| **Look** | the presets Neon Noir, Sunset and Lagoon, or your own colours, effects and text size |
-| **You** | your own picture in the avatar circles |
-| **Settings file** | **Export** and **Import** your whole setup |
-
-**Try it** plays an example in the preview, never on stream. Nothing reaches your stream until you click **Save**.
+Switch each part on or off and pick a look, or make your own, in **✦ Features & Design**.
 
 ## Your stuff stays yours
 
