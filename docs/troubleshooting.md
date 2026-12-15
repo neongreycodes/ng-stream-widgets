@@ -13,13 +13,11 @@ Usually everything just works. If something doesn't, the fix is most likely here
 | Tips show, but slots and dice don't | Only wins show, a losing roll or spin doesn't. If your wins don't show either, reload the site while logged in, so the extension can read your username. |
 | The goal doesn't count | It counts while the on-air tab runs, so **Connect** first. Tips from before you switched the goal on don't count. |
 | The chat stopped after you updated or reloaded the extension | Reload the site's page to reconnect it. |
-| Dark and Custom are gone | Since 2.0.0 there's one look, **Neon Noir** by default, which looks like Dark did. Your Custom colours carried over. Change it in **Features & Design → Look**, then **Save**. |
 | Your changes don't show on stream | Click **Save** in Features & Design. |
 | **Import** is greyed out | Import is locked while you're live. Stop the stream first. |
 | Your picture doesn't show in the avatar circles | Upload it in **Features & Design → You**, then **Save**. |
 | Your picture doesn't make faces | That's expected: an uploaded picture is static. The circle still moves and glows. |
 | The **1080p** tab is dimmed | Your screen is too small for 1080p, so you get 720p. Retina Macs and larger screens keep 1080p. |
-| Show Your Support is gone | It was removed in 2.0.0. Be right back keeps its own screen. |
 
 Still stuck? Open an **[issue](https://github.com/neongreycodes/ng-stream-widgets/issues)** and describe what you see.
 

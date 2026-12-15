@@ -44,7 +44,7 @@ Two Chrome messages you may see, both normal:
 
 While you're live, the site's webcam bar has **Be right back**, **Mute** and **Stop Broadcast**, so you can stay in the chat.
 
-To change what shows up on your stream and how it looks, click **✦ Features & Design** under the Stream panel. [More in the README](../README.md#make-it-your-own-features--design).
+To change what shows up on your stream and how it looks, click **✦ Features & Design** under the Stream panel.
 
 ## Every next stream
 
