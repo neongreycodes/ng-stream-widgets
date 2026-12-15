@@ -38,6 +38,17 @@ Also on board:
 - **Controls on the site:** while you're live, the site's webcam bar shows whether the overlay is on your stream, plus **Be right back**, **Mute** and **Stop Broadcast**. No need to leave the chat.
 - **Shortcuts in any tab:** **Alt+Shift+B** for Be right back, **Alt+Shift+M** for your microphone.
 
+## New in 2.0: the stream goal
+
+Give your goal a title, a target and an icon, and a pill in the top-left corner of your picture shows the title and how far you are, like "120 / 500 tokens", with a bar that fills up.
+
+- **Every token counts once:** tips, paid tip menu requests and paid dares.
+- **Reached:** the pill says so, with confetti.
+- **Your timing:** show it all the time, or every few minutes for a few seconds. It stays on screen during banners and the dare wheel.
+- **Reset count** starts over whenever you want.
+
+It's off until you switch it on in **Features & Design → Goal**.
+
 ## How it works
 
 The **NG Stream Widgets** button on the site's webcam bar opens one tab next to the chat: your camera with the overlay on top, and the **Stream** panel beside it. Pick your camera and quality, click **Connect** once, then **Go Live**.
