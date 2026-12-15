@@ -36,7 +36,7 @@ Two Chrome messages you may see, both normal:
 
 3. **Follow the steps in the panel:** allow and pick your **Camera**, pick the **Quality**, then **Connect**.
 4. Connect brings up a pinned tab, "NG Stream Widgets · on air". Press **Alt+Shift+L** there (**Option+Shift+L** on a Mac) or click the NG icon. The NG Stream Widgets tab comes back by itself.
-5. Click **Go Live**.
+5. Click **Go Live**. The first time, Chrome may ask on the site's tab to use your camera: allow it.
 
 → The site broadcasts the camera "NG Stream Widgets": your picture with the overlay on top. You're glowing. ✨
 
