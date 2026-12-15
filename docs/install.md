@@ -1,14 +1,14 @@
 # Install
 
-You do this once. Afterwards, going live takes three clicks.
+You do this once. Afterwards, going live takes a few clicks.
 
-**You need:** Google Chrome on a Mac or Windows computer · a webcam · your account on webcammodels.com / cammedia.com
+**You need:** Google Chrome 116 or newer on a Mac or Windows computer · a webcam · your account on webcammodels.com / cammedia.com
 
 ---
 
 ## 1. Download
 
-1. **[Download the extension](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.4/ng-stream-widgets-extension-v1.0.4.zip)** and unzip it.
+1. **[Download the extension](https://github.com/neongreycodes/ng-stream-widgets/releases/latest/download/ng-stream-widgets-extension.zip)** and unzip it.
 2. Move the `ng-stream-widgets-extension` folder somewhere it can stay, like your Documents. Chrome loads the extension from there, so don't delete it later.
 
 ## 2. Add it to Chrome
@@ -30,57 +30,35 @@ Two Chrome messages you may see, both normal:
 ## 3. Go live
 
 1. Open the site and log in.
-2. In your **My Webcam** bar, click the new **Streaming Controls** button.
+2. In your **My Webcam** bar, click the new **NG Stream Widgets** button.
 
-→ Chrome's side panel opens next to the site, and a second window opens: the **stage**, your camera with the overlays.
+→ The NG Stream Widgets tab opens next to the chat: your camera with the overlay, and the **Stream** panel beside it.
 
-3. **Follow the steps in the side panel.** It walks you through allowing your camera, sharing the stage and going live.
+3. **Follow the steps in the panel:** allow and pick your **Camera**, pick the **Quality**, then **Connect**.
+4. Connect brings up a pinned tab, "NG Stream Widgets · on air". Press **Alt+Shift+L** there (**Option+Shift+L** on a Mac) or click the NG icon. The NG Stream Widgets tab comes back by itself.
+5. Click **Go Live**.
 
-→ The site broadcasts the camera "NG Stream Widgets": your picture with the overlays on top. You're glowing. ✨
+→ The site broadcasts the camera "NG Stream Widgets": your picture with the overlay on top. You're glowing. ✨
 
-**Keep the stage window open while you're live.** It can sit behind other windows. Closed it by accident? Click **Show stage** in the side panel and share it again.
+**Keep the on-air tab open while you're live.** It can sit in the background. Closing it ends the broadcast; **Connect again** brings it back.
 
----
+While you're live, the site's webcam bar has **Be right back**, **Mute** and **Stop Broadcast**, so you can stay in the chat.
 
-## Your setup
-
-In the side panel under **Setup**, saved for next time:
-
-- **Camera:** which webcam to use
-- **Theme:** Dark or Custom
-- **Ratings, Tips, Chat, Chat games:** switch off what you don't want on your stream
-
-Your username is found automatically. If it's missing or wrong (click the NG icon to check), type it under **Options**.
-
-## Your own look
-
-**Dark** is the standard theme, with the moving glow and confetti. To change colours, effects, text size or layout, click **Edit Custom theme** under **Theme**. A live preview of your overlay opens in a new tab, with the controls in the side panel next to it.
-
-Nothing reaches your stream until you click **Save**. **Close** asks first if you have unsaved changes.
-
-Want your own photo in the avatar circles instead of your site avatar? Use **Upload picture** under **Avatar** in the Custom theme.
-
-Looking for the Glow Animation and Confetti switches? They're in the Custom theme now.
-
-## Save your settings to a file
-
-At the bottom of the side panel, **Export** saves your whole setup, Custom theme and avatar picture included, to a file. **Import** brings it back, for example after reinstalling or on another computer. Import is locked while you're live.
+To change what shows up on your stream and how it looks, click **✦ Features & Design** under the Stream panel. [More in the README](../README.md#make-it-your-own-features--design).
 
 ## Every next stream
 
-Open the site → **Streaming Controls** → **Share this tab** → **Go Live**.
-
-If the page reloads, the stage and side panel close. Click **Streaming Controls** again and you're back.
+Open the site → **NG Stream Widgets** → **Connect** (if the on-air tab isn't open yet) → **Go Live**.
 
 ## Update
 
-When the NG icon or the side panel says **"Update available"**:
+When the NG Stream Widgets tab shows a new version under the NG logo:
 
-1. **[Download the new version](https://github.com/neongreycodes/ng-stream-widgets/releases/download/v1.0.4/ng-stream-widgets-extension-v1.0.4.zip)** and unzip it.
+1. **[Download the new version](https://github.com/neongreycodes/ng-stream-widgets/releases/latest/download/ng-stream-widgets-extension.zip)** and unzip it.
 2. Replace everything inside your `ng-stream-widgets-extension` folder with the new files.
 3. In `chrome://extensions`, click the reload arrow on NG Stream Widgets, then reload the site.
 
-Your settings stay.
+Your settings stay. Best done after your stream.
 
 ## Remove
 
